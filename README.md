@@ -95,7 +95,7 @@ The project follows a streamlined **ELT (Extract, Load, Transform)** pattern opt
 # 📷 Screenshots
 
 ### Architecture Diagram
-> TODO: Insert Architecture Diagram Here (showing CSV -> DuckDB -> Python -> Plots)
+![Architecture Diagram](plots/architecture_diagram.png)
 
 ### Daily Trips Visualization
 > TODO: Insert Screenshot of `plots/daily_trips.png` Here

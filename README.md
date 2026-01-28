@@ -98,10 +98,10 @@ The project follows a streamlined **ELT (Extract, Load, Transform)** pattern opt
 ![Architecture Diagram](plots/architecture_diagram.png)
 
 ### Daily Trips Visualization
-> TODO: Insert Screenshot of `plots/daily_trips.png` Here
+![Daily Trips](plots/daily_trips.png)
 
 ### Hourly Traffic Pattern
-> TODO: Insert Screenshot of `plots/hourly_trips.png` Here
+![Hourly Traffic](plots/hourly_trips.png)
 
 # 🧩 Code Snippets
 
